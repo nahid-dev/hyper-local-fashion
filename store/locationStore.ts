@@ -34,8 +34,8 @@ export const useLocationStore = create<LocationStore>()(
       closeLocationModal: () => set({ isLocationModalOpen: false }),
     }),
     {
-      name: "hlf-location",
-      storage: createJSONStorage(() => localStorage),
+      name: "search-location.store",
+      storage: createJSONStorage(() => sessionStorage),
       // Only persist the selectedArea — modal state should always reset on load
       partialize: (state) => ({ selectedArea: state.selectedArea }),
     }
