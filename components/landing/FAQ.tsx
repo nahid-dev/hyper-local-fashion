@@ -2,11 +2,11 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '..
 
 const FAQ = () => {
   return (
-    <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gray-50">
+    <section className="py-24 px-4 sm:px-6 lg:px-8 bg-background">
         <div className="max-w-[800px] mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
-            <p className="text-gray-600 text-lg">Everything you need to know about shopping with us.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-text-primary mb-4">Frequently Asked Questions</h2>
+            <p className="text-text-secondary text-lg">Everything you need to know about shopping with us.</p>
           </div>
 
           <div>
@@ -40,7 +40,7 @@ const FAQ = () => {
               ].map(({ value, question, answer }) => (
                 <AccordionItem key={value} value={value}>
                   <AccordionTrigger className="text-lg font-medium text-left cursor-pointer">{question}</AccordionTrigger>
-                  <AccordionContent className="text-gray-600 text-base leading-relaxed">
+                  <AccordionContent className="text-text-secondary text-base leading-relaxed">
                     {answer}
                   </AccordionContent>
                 </AccordionItem>

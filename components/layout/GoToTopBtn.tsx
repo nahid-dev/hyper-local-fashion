@@ -24,7 +24,7 @@ const GoToTopBtn = () => {
         })
     }
     return (
-        showBtn && <Button onClick={handleClick} className='fixed bottom-6 right-6 size-14 rounded-full bg-mabel-600 text-white transition-all duration-300 hover:scale-110 hover:bg-mabel-700 z-50'><ArrowUp className='size-6' /></Button>
+        showBtn && <Button onClick={handleClick} className='fixed bottom-6 right-6 size-14 rounded-full bg-primary text-primary-foreground transition-all duration-300 hover:scale-110 hover:bg-primary-hover z-50'><ArrowUp className='size-6' /></Button>
     )
 }
 

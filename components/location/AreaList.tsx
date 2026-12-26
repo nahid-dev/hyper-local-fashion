@@ -13,9 +13,9 @@ export default function AreaList({ areas, selectedArea, onSelect }: AreaListProp
   if (areas.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center py-10 text-center">
-        <MapPin className="w-8 h-8 text-mabel-300 mb-2" />
-        <p className="text-sm text-gray-500 font-medium">No areas found</p>
-        <p className="text-xs text-gray-400 mt-1">Try a different search term</p>
+        <MapPin className="w-8 h-8 text-secondary mb-2" />
+        <p className="text-sm text-text-secondary font-medium">No areas found</p>
+        <p className="text-xs text-text-secondary/80 mt-1">Try a different search term</p>
       </div>
     );
   }
@@ -31,7 +31,7 @@ export default function AreaList({ areas, selectedArea, onSelect }: AreaListProp
     <div className="space-y-4">
       {Object.entries(groupedAreas).map(([city, cityAreas]) => (
         <div key={city}>
-          <p className="text-[11px] font-semibold uppercase tracking-widest text-mabel-600 mb-1.5 px-1">
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-primary mb-1.5 px-1">
             {city}
           </p>
           <ul className="space-y-0.5">
@@ -44,8 +44,8 @@ export default function AreaList({ areas, selectedArea, onSelect }: AreaListProp
                     onClick={() => onSelect(area)}
                     className={`w-full text-left flex items-center justify-between px-3 py-2.5 rounded text-sm font-medium transition-all cursor-pointer group ${
                       isSelected
-                        ? "bg-mabel-600 text-white"
-                        : "text-[#111827] hover:bg-mabel-50 hover:text-mabel-700"
+                        ? "bg-primary text-primary-foreground"
+                        : "text-text-primary hover:bg-primary/10 hover:text-primary-hover"
                     }`}
                   >
                     <span>{area.name}</span>

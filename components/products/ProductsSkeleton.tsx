@@ -2,7 +2,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 export function ProductCardSkeleton() {
   return (
-    <div className="min-w-0 bg-white border border-gray-200 rounded overflow-hidden flex flex-col">
+    <div className="min-w-0 bg-surface border border-border rounded overflow-hidden flex flex-col">
       {/* Image placeholder */}
       <Skeleton className="aspect-square sm:aspect-[4/3] w-full rounded-none" />
 
@@ -21,7 +21,7 @@ export function ProductCardSkeleton() {
           <Skeleton className="h-3 w-4/5" />
         </div>
 
-        <div className="mt-auto pt-2 sm:pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
+        <div className="mt-auto pt-2 sm:pt-3 border-t border-border flex items-center justify-between gap-2">
           <Skeleton className="h-4 sm:h-5 w-14 sm:w-20" />
           <Skeleton className="h-3.5 w-10 sm:w-14" />
         </div>
@@ -52,10 +52,10 @@ export function ProductGridSkeleton({ count = 8 }: { count?: number }) {
 
 export default function ProductsPageSkeleton() {
   return (
-    <main className="min-h-[calc(100vh-80px)] bg-white">
+    <main className="min-h-[calc(100vh-80px)] bg-background">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-10 lg:py-14">
         {/* Location banner skeleton */}
-        <div className="bg-mabel-50/60 border border-mabel-100 rounded px-4 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 mb-6 sm:mb-10">
+        <div className="bg-surface border border-border rounded px-4 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 mb-6 sm:mb-10">
           <div className="flex items-center gap-3">
             <Skeleton className="w-10 h-10 rounded shrink-0" />
             <div className="space-y-2">
@@ -93,7 +93,7 @@ export default function ProductsPageSkeleton() {
 
 export function ProductDetailsSkeleton() {
   return (
-    <main className="min-h-[calc(100vh-80px)] bg-white">
+    <main className="min-h-[calc(100vh-80px)] bg-background">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-10">
         {/* Breadcrumb skeleton */}
         <div className="flex items-center gap-2 mb-6">

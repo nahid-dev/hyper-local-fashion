@@ -14,9 +14,9 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-mabel-600 text-white hover:bg-mabel-700",
+        default: "bg-primary text-primary-foreground hover:bg-primary-hover",
         outline:
-          "border-2 border-gray-200 hover:border-mabel-600 hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:bg-input/30",
+          "border-2 border-border bg-surface text-text-primary hover:border-primary hover:text-primary aria-expanded:bg-muted aria-expanded:text-foreground dark:bg-input/30",
         secondary:
           "bg-secondary text-secondary-foreground hover:bg-[color-mix(in_oklch,var(--secondary),var(--foreground)_5%)] aria-expanded:bg-secondary aria-expanded:text-secondary-foreground",
         ghost:

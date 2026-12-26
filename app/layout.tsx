@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import LocationModal from "@/components/location/LocationModal";
+import CartDrawer from "@/components/cart/CartDrawer";
 import GoToTopBtn from "@/components/layout/GoToTopBtn";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
@@ -41,8 +42,9 @@ export default function RootLayout({
 
         <Footer />
 
-        {/* Global modal — rendered once at root, state managed via Zustand */}
+        {/* Global modals & drawers — rendered once at root, state managed via Zustand */}
         <LocationModal />
+        <CartDrawer />
       </body>
     </html>
   );

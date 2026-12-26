@@ -16,14 +16,14 @@ function ProductsFeedbackLayout({
   action,
 }: FeedbackLayoutProps) {
   return (
-    <div className="border border-dashed border-gray-200 rounded bg-gray-50/50 px-4 py-14 sm:py-20 text-center flex flex-col items-center justify-center">
-      <div className="inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded bg-mabel-50 border border-mabel-100 mb-5">
+    <div className="border border-dashed border-border rounded bg-surface px-4 py-14 sm:py-20 text-center flex flex-col items-center justify-center">
+      <div className="inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded bg-primary/10 border border-secondary/40 mb-5">
         {icon}
       </div>
-      <h2 className="text-lg sm:text-2xl font-bold text-[#111827] mb-2">
+      <h2 className="text-lg sm:text-2xl font-bold text-text-primary mb-2">
         {title}
       </h2>
-      <p className="text-xs sm:text-sm text-gray-500 max-w-md mx-auto leading-relaxed mb-6">
+      <p className="text-xs sm:text-sm text-text-secondary max-w-md mx-auto leading-relaxed mb-6">
         {description}
       </p>
       {action}
@@ -42,7 +42,7 @@ export function ProductsEmptyState({
 }: EmptyCatalogProps) {
   return (
     <ProductsFeedbackLayout
-      icon={<ShoppingBag className="w-7 h-7 sm:w-9 sm:h-9 text-mabel-600" />}
+      icon={<ShoppingBag className="w-7 h-7 sm:w-9 sm:h-9 text-primary" />}
       title="No products available yet"
       description={`Local boutiques in ${areaName} haven't listed any fashion items yet. Check back soon or browse a nearby neighbourhood.`}
       action={
@@ -78,7 +78,7 @@ export function ProductsNoResultsState({
 
   return (
     <ProductsFeedbackLayout
-      icon={<SearchX className="w-7 h-7 sm:w-9 sm:h-9 text-mabel-600" />}
+      icon={<SearchX className="w-7 h-7 sm:w-9 sm:h-9 text-primary" />}
       title="No matching products found"
       description={description}
       action={

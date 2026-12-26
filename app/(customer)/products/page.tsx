@@ -80,23 +80,23 @@ export default function ProductsPage() {
       : (categories.find((c) => c.id === selectedCategory)?.name ?? selectedCategory);
 
   return (
-    <main className="min-h-[calc(100vh-80px)] bg-white">
+    <main className="min-h-[calc(100vh-80px)] bg-background">
       {selectedArea ? (
         /* ── Area selected — show temporary mock products ── */
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-10 lg:py-14">
           {/* Location context banner */}
-          <div className="bg-mabel-50 border border-mabel-200 rounded px-4 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 mb-6 sm:mb-10">
+          <div className="bg-surface border border-border rounded px-4 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 mb-6 sm:mb-10">
             <div className="flex items-center gap-3 min-w-0">
-              <div className="bg-mabel-600 text-white p-2 sm:p-2.5 rounded shrink-0">
+              <div className="bg-primary text-primary-foreground p-2 sm:p-2.5 rounded shrink-0">
                 <MapPin className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
               <div className="min-w-0">
-                <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-mabel-600 mb-0.5">
+                <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-primary mb-0.5">
                   Browsing products near
                 </p>
-                <p className="text-base sm:text-xl font-bold text-[#111827] truncate">
+                <p className="text-base sm:text-xl font-bold text-text-primary truncate">
                   📍 {selectedArea.name}
-                  <span className="text-xs sm:text-sm font-medium text-gray-500 ml-2">
+                  <span className="text-xs sm:text-sm font-medium text-text-secondary ml-2">
                     {selectedArea.city}
                   </span>
                 </p>
@@ -105,7 +105,7 @@ export default function ProductsPage() {
             <button
               id="products-change-location"
               onClick={openLocationModal}
-              className="text-xs sm:text-sm font-semibold text-mabel-600 hover:text-mabel-700 flex items-center gap-1 transition-colors cursor-pointer group self-start sm:self-auto shrink-0"
+              className="text-xs sm:text-sm font-semibold text-primary hover:text-primary-hover flex items-center gap-1 transition-colors cursor-pointer group self-start sm:self-auto shrink-0"
             >
               Change area
               <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -116,10 +116,10 @@ export default function ProductsPage() {
           <div className="flex flex-col gap-4 mb-6 sm:mb-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
               <div>
-                <h1 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#111827]">
+                <h1 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-text-primary">
                   Local Fashion Catalog
                 </h1>
-                <p className="text-xs sm:text-sm text-gray-500 mt-1">
+                <p className="text-xs sm:text-sm text-text-secondary mt-1">
                   Showing {visibleProducts.length} available{" "}
                   {visibleProducts.length === 1 ? "item" : "items"} across Clothes, Shoes &amp; Bags
                 </p>
@@ -127,7 +127,7 @@ export default function ProductsPage() {
 
               {/* Product search */}
               <div className="relative w-full md:w-72">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-mabel-600 pointer-events-none" />
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-primary pointer-events-none" />
                 <input
                   id="products-search"
                   type="text"
@@ -135,14 +135,14 @@ export default function ProductsPage() {
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search clothes, shoes, bags..."
                   autoComplete="off"
-                  className="w-full pl-9 pr-9 py-2 sm:py-2.5 text-sm rounded border border-mabel-200 bg-mabel-50/70 text-[#111827] placeholder:text-gray-400 outline-none focus:border-mabel-600 focus:ring-2 focus:ring-mabel-600/20 transition-all"
+                  className="w-full pl-9 pr-9 py-2 sm:py-2.5 text-sm rounded border border-border bg-surface text-text-primary placeholder:text-text-secondary/70 outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                 />
                 {searchQuery ? (
                   <button
                     type="button"
                     onClick={() => setSearchQuery("")}
                     aria-label="Clear product search"
-                    className="absolute right-2.5 top-1/2 -translate-y-1/2 p-0.5 text-gray-400 hover:text-gray-600 cursor-pointer"
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 p-0.5 text-text-secondary hover:text-text-primary cursor-pointer"
                   >
                     <X className="w-4 h-4" />
                   </button>
@@ -156,8 +156,8 @@ export default function ProductsPage() {
                 onClick={() => handleCategoryChange("all")}
                 className={`shrink-0 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded text-xs sm:text-sm font-medium transition-colors cursor-pointer border ${
                   selectedCategory === "all"
-                    ? "bg-mabel-600 text-white border-mabel-600"
-                    : "bg-white text-gray-700 border-gray-200 hover:border-mabel-400"
+                    ? "bg-primary text-primary-foreground border-primary"
+                    : "bg-surface text-text-primary border-border hover:border-primary"
                 }`}
               >
                 All ({products.length})
@@ -172,8 +172,8 @@ export default function ProductsPage() {
                     onClick={() => handleCategoryChange(category.id)}
                     className={`shrink-0 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded text-xs sm:text-sm font-medium transition-colors cursor-pointer border ${
                       isActive
-                        ? "bg-mabel-600 text-white border-mabel-600"
-                        : "bg-white text-gray-700 border-gray-200 hover:border-mabel-400"
+                        ? "bg-primary text-primary-foreground border-primary"
+                        : "bg-surface text-text-primary border-border hover:border-primary"
                     }`}
                   >
                     {category.name} ({count})
@@ -212,13 +212,13 @@ export default function ProductsPage() {
       ) : (
         /* ── No area selected — prompt to choose ── */
         <div className="flex flex-col items-center justify-center min-h-[calc(100vh-80px)] px-4 text-center">
-          <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 rounded bg-mabel-50 mb-6 sm:mb-8">
-            <MapPin className="w-9 h-9 sm:w-11 sm:h-11 text-mabel-600" />
+          <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 rounded bg-primary/10 border border-secondary/40 mb-6 sm:mb-8">
+            <MapPin className="w-9 h-9 sm:w-11 sm:h-11 text-primary" />
           </div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#111827] mb-3">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-text-primary mb-3">
             Set your delivery area first
           </h1>
-          <p className="text-sm sm:text-base text-gray-500 max-w-sm mx-auto leading-relaxed mb-6 sm:mb-8">
+          <p className="text-sm sm:text-base text-text-secondary max-w-sm mx-auto leading-relaxed mb-6 sm:mb-8">
             Choose your neighbourhood to discover nearby boutiques and fashion
             products available for fast delivery.
           </p>

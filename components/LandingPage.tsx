@@ -34,7 +34,7 @@ import FinalCTABanner from "./landing/FinalCTABanner";
 export default function LandingPage() {
 
   return (
-    <div className="min-h-screen bg-white text-[#111827]" style={{ fontFamily: "'Inter', sans-serif" }}>
+    <div className="min-h-screen bg-background text-text-primary" style={{ fontFamily: "'Inter', sans-serif" }}>
       
       {/* 2. Hero Section */}
       <Hero/>

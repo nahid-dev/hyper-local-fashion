@@ -80,23 +80,23 @@ export default function LocationModal() {
         className="fixed inset-0 z-50 flex items-center justify-center p-4 pointer-events-none"
       >
         <div
-          className="relative w-full max-w-md bg-white rounded-2xl shadow-2xl pointer-events-auto flex flex-col max-h-[90vh] animate-in fade-in zoom-in-95 duration-200"
+          className="relative w-full max-w-md bg-surface rounded-2xl shadow-2xl border border-border pointer-events-auto flex flex-col max-h-[90vh] animate-in fade-in zoom-in-95 duration-200"
           onClick={(e) => e.stopPropagation()}
         >
           {/* Header */}
-          <div className="flex items-start justify-between px-6 pt-6 pb-4 border-b border-gray-100">
+          <div className="flex items-start justify-between px-6 pt-6 pb-4 border-b border-border">
             <div className="flex items-center gap-3">
-              <div className="bg-mabel-50 p-2.5 rounded-xl">
-                <MapPin className="w-5 h-5 text-mabel-600" />
+              <div className="bg-primary/10 p-2.5 rounded-xl">
+                <MapPin className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2
                   id="location-modal-title"
-                  className="text-lg font-bold text-[#111827] leading-tight"
+                  className="text-lg font-bold text-text-primary leading-tight"
                 >
                   Choose Your Delivery Area
                 </h2>
-                <p className="text-sm text-gray-500 mt-0.5">
+                <p className="text-sm text-text-secondary mt-0.5">
                   Discover nearby stores and products
                 </p>
               </div>
@@ -104,7 +104,7 @@ export default function LocationModal() {
             <button
               id="location-modal-close"
               onClick={closeLocationModal}
-              className="p-1.5 rounded-lg text-gray-400 hover:text-gray-600 hover:bg-gray-100 transition-colors cursor-pointer shrink-0 ml-2"
+              className="p-1.5 rounded-lg text-text-secondary hover:text-text-primary hover:bg-background transition-colors cursor-pointer shrink-0 ml-2"
               aria-label="Close modal"
             >
               <X className="w-5 h-5" />

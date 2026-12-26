@@ -10,7 +10,7 @@ interface AreaSearchProps {
 export default function AreaSearch({ value, onChange }: AreaSearchProps) {
   return (
     <div className="relative">
-      <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-mabel-600 pointer-events-none" />
+      <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-primary pointer-events-none" />
       <input
         id="area-search"
         type="text"
@@ -18,7 +18,7 @@ export default function AreaSearch({ value, onChange }: AreaSearchProps) {
         onChange={(e) => onChange(e.target.value)}
         placeholder="Search area..."
         autoComplete="off"
-        className="w-full pl-10 pr-4 py-2.5 text-sm rounded border border-mabel-200 bg-mabel-50 text-[#111827] placeholder:text-gray-400 outline-none focus:border-mabel-600 focus:ring-2 focus:ring-mabel-600/20 transition-all"
+        className="w-full pl-10 pr-4 py-2.5 text-sm rounded border border-border bg-background text-text-primary placeholder:text-text-secondary/70 outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
       />
     </div>
   );

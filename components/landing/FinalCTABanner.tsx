@@ -7,17 +7,17 @@ const FinalCTABanner = () => {
   const { openLocationModal } = useLocationStore();
 
   return (
-    <section className="py-24 px-4 sm:px-6 lg:px-8 bg-[#1f7c9b]">
+    <section className="py-24 px-4 sm:px-6 lg:px-8 bg-primary">
       <div className="max-w-[1280px] mx-auto text-center">
-        <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+        <h2 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6">
           Your Neighborhood Fashion Marketplace
         </h2>
-        <p className="text-[#effbfc] text-xl max-w-2xl mx-auto mb-10 opacity-90">
+        <p className="text-secondary text-xl max-w-2xl mx-auto mb-10">
           Discover fashion from local stores near you. Get it delivered today.
         </p>
         <Button
           id="cta-explore-nearby"
-          className="px-10 py-5 bg-white text-mabel-600 font-bold text-lg hover:bg-gray-100 transition-color"
+          className="px-10 py-5 bg-surface text-primary font-bold text-lg hover:bg-background transition-colors"
           onClick={openLocationModal}
         >
           Explore Nearby Fashion
